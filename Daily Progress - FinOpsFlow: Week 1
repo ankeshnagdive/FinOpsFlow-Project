@@ -1,13 +1,11 @@
-Today we took some random data set from kaggle and we clean that data with the help of Excel
+## Daily Project Update – FinOpsFlow
+
+I took some random data set from kaggle and we clean that data with the help of Excel
 checked the data and clean it identified the unusual records and low-utilisation candidates.
 Update FinOps Flow Simulation Assumption
 Correct the Data Quality report
 
-## Daily Project Update – FinOpsFlow
 
-**Date:** 16 December 2026
-
-### Work Completed Today
 
 1. Completed Data Quality Analysis on the cloud billing dataset.
 2. Checked missing values, duplicate records, duplicate billing records, invalid dates and cost mismatches.
