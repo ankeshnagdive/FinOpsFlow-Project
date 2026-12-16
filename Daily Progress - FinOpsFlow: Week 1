@@ -1,0 +1,41 @@
+Today we took some random data set from kaggle and we clean that data with the help of Excel
+checked the data and clean it identified the unusual records and low-utilisation candidates.
+Update FinOps Flow Simulation Assumption
+Correct the Data Quality report
+
+## Daily Project Update – FinOpsFlow
+
+**Date:** 16 December 2026
+
+### Work Completed Today
+
+1. Completed Data Quality Analysis on the cloud billing dataset.
+2. Checked missing values, duplicate records, duplicate billing records, invalid dates and cost mismatches.
+3. Implemented ZERO_COST anomaly detection and identified 13 records.
+4. Implemented HIGH_COST anomaly detection using the Z-score method and identified 358 records.
+5. Implemented LONG_WINDOW anomaly detection and identified 367 records.
+6. Implemented UTIL_EXTREME anomaly detection and identified 28 records.
+7. Combined all four anomaly detection rules into one analysis.
+8. Identified 699 unique unusual records from the dataset.
+9. Generated separate CSV and Excel reports for anomaly records.
+
+### Final Analysis Results
+
+- Total Dataset Records: 124,275
+- Total Anomaly Flags: 766
+- Unique Unusual Records: 699
+- Records with One Anomaly: 632
+- Records with Two Anomalies: 67
+
+### Tools Used
+- Python
+- Jupyter Notebook
+- Pandas
+- NumPy
+- Excel
+- Kaggle Dataset
+
+### Next Steps
+- Complete the final consolidated report.
+- Prepare visualizations and dashboards.
+- Document the project findings and business insights.
