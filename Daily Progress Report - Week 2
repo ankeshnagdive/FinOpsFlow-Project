@@ -1,0 +1,41 @@
+## Daily Project Update – FinOpsFlow (17 December 2026)
+
+### Work Completed Today
+
+1. Fixed the file paths in the data quality and anomaly detection notebook using the project directory structure.
+2. Organized the dataset path inside `data/raw/` folder.
+3. Restored the required Python library imports, column names, and project rule parameters.
+4. Successfully executed the complete Jupyter Notebook from beginning to end without errors.
+5. Verified the anomaly detection results with the previous submitted findings.
+6. Checked the reproduction results in Section 7 of the notebook.
+
+### Verified Results
+
+| Anomaly Type | Records |
+|---|---:|
+| ZERO_COST | 13 |
+| HIGH_COST | 358 |
+| LONG_WINDOW | 367 |
+| UTIL_EXTREME | 28 |
+| **Total Anomaly Flags** | **766** |
+| **Unique Unusual Records** | **699** |
+| One-flag Records | 632 |
+| Two-flag Records | 67 |
+
+### Important Observation
+
+- 19 out of 21 reproduction checks matched.
+- The HIGH_COST count changed from 357 to 358 because the current notebook uses the exact Z-score calculation instead of the earlier rounded Z-score method.
+- The unique unusual records count changed from 698 to 699 accordingly.
+- The current results match the expected anomaly counts provided by the team lead.
+
+### Pending Tasks
+
+1. Document the exact Z-score calculation, ddof setting, and strict threshold rule in `docs/simulation_assumptions.md`.
+2. Explain why all 358 HIGH_COST records belong to the six hours-based services.
+3. Verify all nine CSV outputs against the submitted Excel workbook.
+4. Prepare `outputs/savings_scenarios.csv` with hypothetical 20%, 30%, and 50% savings scenarios.
+5. Prepare `outputs/anomaly_flag_counts.csv`.
+6. Clearly label savings scenarios as hypothetical estimates, not actual savings.
+
+**Today's Status:** Project-relative paths fixed, complete notebook execution successful, and anomaly results verified.
