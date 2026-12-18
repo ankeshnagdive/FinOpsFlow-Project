@@ -39,3 +39,160 @@
 6. Clearly label savings scenarios as hypothetical estimates, not actual savings.
 
 **Today's Status:** Project-relative paths fixed, complete notebook execution successful, and anomaly results verified.
+
+
+# FinOpsFlow Project - Daily Progress Report
+**Date:** 18 December 2026
+
+## Today's Work Summary
+
+Today, we worked on Tasks 5 to 8 of the FinOpsFlow project. We completed anomaly analysis, generated output reports, validated CSV and Excel files, and updated the savings report with clear hypothetical labels.
+
+---
+
+## Task 5: HIGH_COST Anomaly Analysis
+
+- Analysed HIGH_COST anomaly records across different cloud services.
+- Grouped HIGH_COST records by Service Name.
+- Created a service-wise summary using `groupby()` and `size()`.
+- Checked the usage units of the identified services.
+- Verified that all six services with HIGH_COST records use Hours-based billing.
+
+**Results:**
+
+| Service Name | HIGH_COST Records |
+|---|---:|
+| Cloud SQL | 79 |
+| Cloud Spanner | 72 |
+| App Engine | 60 |
+| Cloud Dataflow | 54 |
+| Compute Engine | 50 |
+| Cloud Dataproc | 43 |
+| **Total** | **358** |
+
+- Total services identified: 6
+- Usage unit found: Hours
+
+This analysis helped identify which cloud services contributed to the HIGH_COST anomalies.
+
+---
+
+## Task 6: Generate and Validate Summary Reports
+
+- Generated 9 summary CSV files from the data quality and anomaly analysis notebook.
+- Saved all 9 CSV files inside `outputs/summary_tables/`.
+- Created an Excel workbook named `04_summary_tables.xlsx`.
+- Verified that all 9 CSV files were correctly matched with their respective Excel sheets.
+- Compared row counts and column counts for every file.
+
+**Validation Results:**
+
+| Validation | Result |
+|---|---:|
+| Total CSV files | 9 |
+| Total Excel sheets | 9 |
+| Matching files | 9 |
+| Different files | 0 |
+| Missing sheets | 0 |
+
+All 9 CSV files matched their respective Excel sheets successfully.
+
+---
+
+## Task 7: Create Separate Savings and Anomaly Reports
+
+Created two separate output files inside the `outputs` folder.
+
+### 1. savings_scenarios.csv
+
+- Prepared hypothetical savings scenarios for six Hours-based cloud services.
+- Used three savings assumptions:
+  - Low Scenario: 20%
+  - Base Scenario: 30%
+  - High Scenario: 50%
+- Calculated estimated savings for each service.
+- Added a TOTAL row to show combined estimated savings.
+
+**Savings Summary:**
+
+| Scenario | Estimated Savings (USD) |
+|---|---:|
+| Low (20%) | $195,848.52 |
+| Base (30%) | $293,772.78 |
+| High (50%) | $489,621.30 |
+
+Total low-utilisation records considered: 1,380.
+
+### 2. anomaly_flag_counts.csv
+
+Created a separate report containing the count of records under each anomaly flag.
+
+| Anomaly Flag | Records |
+|---|---:|
+| ZERO_COST | 13 |
+| HIGH_COST | 358 |
+| LONG_WINDOW | 367 |
+| UTIL_EXTREME | 28 |
+
+Both reports were successfully generated and saved in the `outputs` folder.
+
+---
+
+## Task 8: Clearly Label Savings as Hypothetical
+
+Updated the savings report to clearly communicate that estimated savings are not actual savings.
+
+### Changes Made
+
+- Updated savings column names:
+  - `Estimated_Low_Savings_20pct_USD`
+  - `Estimated_Base_Savings_30pct_USD`
+  - `Estimated_High_Savings_50pct_USD`
+- Added a new column named `Savings_Status`.
+- Added the label:
+
+  **Hypothetical Estimate - Not Actual Savings**
+
+- Applied this label to all six services and the TOTAL row.
+- Re-ran the updated code in Jupyter Notebook.
+- Verified the updated output.
+- Uploaded the updated `savings_scenarios.csv` to the GitHub `outputs` folder.
+- Checked the GitHub file and confirmed that the new `Savings_Status` column and hypothetical labels are visible.
+
+---
+
+## GitHub Repository Updates
+
+- Organised the project files into separate folders such as `docs`, `notebooks`, `outputs`, and `data`.
+- Uploaded the corrected working notebook to the GitHub `notebooks` folder.
+- Uploaded the simulation assumptions documentation.
+- Uploaded the 9 summary CSV files and the Excel workbook.
+- Uploaded the separate savings and anomaly reports.
+- Verified the updated savings report on GitHub.
+
+---
+
+## Final Project Progress
+
+| Task | Status |
+|---|---|
+| Task 1 | Completed |
+| Task 2 | Completed |
+| Task 3 | Completed |
+| Task 4 | Completed |
+| Task 5 | Completed |
+| Task 6 | Completed |
+| Task 7 | Completed |
+| Task 8 | Completed |
+
+**Overall Progress: 8 out of 8 planned tasks completed.**
+
+### Key Achievements Today
+
+1. Completed service-wise HIGH_COST anomaly analysis.
+2. Generated 9 summary CSV reports.
+3. Created and validated the Excel summary workbook.
+4. Prepared separate savings and anomaly reports.
+5. Calculated three hypothetical savings scenarios for six cloud services.
+6. Clearly labelled estimated savings as hypothetical, not actual.
+7. Updated and verified the reports on GitHub.
