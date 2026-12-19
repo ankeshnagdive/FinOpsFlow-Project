@@ -196,3 +196,46 @@ Updated the savings report to clearly communicate that estimated savings are not
 5. Calculated three hypothetical savings scenarios for six cloud services.
 6. Clearly labelled estimated savings as hypothetical, not actual.
 7. Updated and verified the reports on GitHub.
+
+
+# FinOpsFlow Project - Daily Work Update
+
+# FinOpsFlow Project - Daily Work Update
+
+**Date:** 19 December 2026
+
+## Work Completed Today
+
+### 1. Nested Overlapping Billing Windows Fix
+- Reviewed the existing overlap detection logic in Notebook Cell 3.
+- Replaced the previous approach with cumulative maximum end-date logic.
+- Updated the validation to detect nested overlapping billing windows for the same resource.
+- Executed Cell 3 successfully.
+- Verified the nested overlap detection logic.
+- Final dataset result: **0 overlapping billing windows (PASS).**
+
+### 2. Data Quality Validation
+- Executed the complete data quality checks in Cell 3.
+- Verified missing values, duplicate records, cost calculations, CPU and memory ranges, and other validation conditions.
+- Confirmed that the overlap validation returned PASS.
+
+### 3. Final Anomaly Count Verification
+- Confirmed **358 HIGH_COST records**.
+- Confirmed **699 unique unusual records**.
+- Reviewed the difference between the earlier counts of 357 HIGH_COST and 698 unique unusual records.
+- Identified the reason: the earlier method rounded z-scores to two decimal places.
+- Updated the notebook summary to explain the difference.
+
+### 4. Project Path and Dataset Configuration
+- Configured project and dataset paths using the repository structure instead of relying on a fixed Desktop path.
+- Confirmed the agreed dataset filename is being used.
+
+## Overall Status
+
+All three major Team Lead requirements have been addressed:
+
+1. Repository-relative project and dataset paths.
+2. Nested overlapping billing windows detection logic.
+3. Updated anomaly counts and explanation in the notebook summary.
+
+**Overall Progress: Major notebook updates and validations completed.**
