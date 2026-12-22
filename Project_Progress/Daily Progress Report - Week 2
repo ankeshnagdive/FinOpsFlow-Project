@@ -239,3 +239,53 @@ All three major Team Lead requirements have been addressed:
 3. Updated anomaly counts and explanation in the notebook summary.
 
 **Overall Progress: Major notebook updates and validations completed.**
+
+
+Date: 22 December 2026
+Project: FinOpsFlow - Cloud Cost Optimization and Anomaly Detection
+- Updated the dataset path to use the correct GitHub repository location.
+- Verified the repository and dataset paths.
+- Confirmed that the notebook loads FinOpsFlow_Original_Data.csv.
+- Verified 124,275 records and 15 original columns.
+- Executed the main data quality and anomaly analysis notebook.
+- Verified missing values, duplicate records, duplicate billing keys and cost calculation mismatches.
+- All four checks returned zero issues.
+- Updated the billing-window overlap detection using cumulative maximum end dates.
+- Confirmed that no overlapping billing windows were detected.
+Anomaly Type	Records
+ZERO_COST	13
+HIGH_COST	358
+LONG_WINDOW	367
+UTIL_EXTREME	28
+Total Flags	766
+Unique Unusual Records	699
+- Verified 67 records with multiple anomaly flags.
+- Corrected the earlier HIGH_COST discrepancy by using exact, unrounded Z-scores.
+- Documented why the earlier results showed 357 HIGH_COST and 698 unique unusual records.
+- Verified 4,943 records with both CPU and Memory utilisation below 20%.
+- Verified 1,223 records with both CPU and Memory utilisation below 10%.
+- Reviewed service-level low-utilisation results.
+- Recalculated hypothetical savings scenarios using 20%, 30% and 50% rightsizing assumptions.
+Scenario	Estimated Savings
+Low	$0.20 million
+Base	$0.29 million
+High	$0.49 million
+These are estimates, not actual realised savings.
+- Generated and verified nine CSV summary tables in outputs/summary_tables/.
+- Generated the Excel workbook outputs/04_summary_tables.xlsx.
+- Verified the reproduction check against earlier findings.
+- Inspected FinOpsFlow_Final_Anomaly_Report.xlsx.
+- Verified both Anomaly_Summary and Unusual_Records sheets.
+- Confirmed 699 unusual records and 27 columns in the unusual records sheet.
+- Regenerated a corrected copy of the final anomaly report.
+- Verified the local Git repository and current branch.
+- Removed the duplicate 9 csv files folder from the GitHub branch.
+- Completed the file extension corrections.
+- Removed unnecessary empty placeholder files.
+- Removed temporary Git verification cells from the analysis notebook.
+- Finalised the corrected anomaly report with 358 HIGH_COST records and 699 unique unusual records.
+- Uploaded the final anomaly report to the FinOpsFlow Reports folder.
+- Completed the required report and repository file management.
+- Verified the updated report structure and anomaly results.
+Main notebook execution, data validation, anomaly detection, savings analysis and summary table generation have been completed and verified.
+
