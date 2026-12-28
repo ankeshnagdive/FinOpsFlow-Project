@@ -1,1 +1,34 @@
+# Daily Work Report
+**Project:** FinOpsFlow  
+**Date:** 28 December 2026  
+**Branch:** `ankeshnagdive`
 
+## Tasks Completed
+
+### 1. Repository Path Configuration Verification
+- Verified automatic Git repository root detection using the `.git` directory.
+- Verified the project-relative dataset path.
+- Confirmed that the original dataset was correctly detected inside `FinOpsFlow-Project/data/raw/`.
+- Verified the output and summary table directory paths.
+
+### 2. Notebook Execution Verification
+- Opened `notebooks/04_data_quality_anomaly_utilisation_paths_fixed.ipynb` in JupyterLab.
+- Verified the initial code cell, including library imports, column configurations, dataset path and project parameters.
+- Confirmed that the dataset and required project directories were accessible.
+
+### 3. Fresh Kernel Testing
+- Restarted the Jupyter notebook kernel to clear previously stored variables and runtime state.
+- Re-executed all notebook cells sequentially, starting from the first cell.
+- Successfully executed the entire notebook without any runtime errors.
+- Verified that the notebook generated outputs successfully after the kernel restart.
+
+### 4. Final Validation
+- Confirmed that the notebook can execute from a fresh kernel without depending on previously loaded variables.
+- Verified that the repository-relative path configuration works in the current local project environment.
+- Completed the fresh execution test successfully.
+
+## Final Status
+- Notebook execution: **Successful**
+- Fresh kernel testing: **Passed**
+- Runtime errors: **None observed**
+- Dataset path verification: **Completed**
