@@ -125,12 +125,6 @@ The files contain different levels of detail, so both were retained.
 
 **Current Status:** Core analysis, visualizations and CSV exports completed. Final validation and GitHub integration are pending.
 
-
-
-
-
-
-
 ## Final Status
 - Notebook execution: **Successful**
 - Fresh kernel testing: **Passed**
