@@ -32,3 +32,115 @@
 **Business Unit Economics task: Completed.**
 
 The final notebook, updated assumptions documentation and all five CSV output files are now available in the GitHub feature branch for team review.
+
+
+
+
+
+# FinOpsFlow Project: Clean-clone Testing Report
+
+**Date:** 01 January 2027  
+**Branch:** `ankeshnagdive`  
+**Testing Environment:** Windows, Anaconda Prompt, Python 3.13.5
+
+## 1. Objective
+
+Perform clean-clone testing of the FinOpsFlow GitHub repository to verify project structure, required datasets, notebooks, output files, documentation and notebook execution.
+
+## 2. Work Completed
+
+### A. Fresh GitHub Clone
+- Created a separate clean clone named `FinOpsFlow-clean-test`.
+- Successfully cloned the `ankeshnagdive` branch.
+- Verified that the local branch is up to date with the remote branch.
+- Confirmed that the Git working tree was clean.
+
+### B. Project Structure Verification
+Verified the availability of:
+- `docs`
+- `documentation`
+- `FinOpsFlow-Project`
+- `Member_1_Date_Cleaning`
+- `notebooks`
+- `outputs`
+
+### C. Dataset Verification
+- Verified `FinOpsFlow_Original_Data.csv`.
+- Confirmed that the original dataset is available in `FinOpsFlow-Project/data/raw`.
+- File size: approximately 18.9 MB.
+
+### D. Notebook Verification
+Verified the availability of:
+1. `04_data_quality_anomaly_utilisation_paths_fixed.ipynb`
+2. `05_business_unit_economics.ipynb`
+3. `date_cleaning.ipynb`
+
+### E. Output and Documentation Verification
+- Verified `anomaly_flag_counts.csv`.
+- Verified all 9 CSV files under `outputs/summary_tables`.
+- Verified Business Unit Economics output CSV files.
+- Verified `docs/simulation_assumptions.md`.
+
+### F. Python Environment Verification
+Confirmed the availability of:
+- Python 3.13.5
+- Pandas
+- NumPy
+- Matplotlib
+- Seaborn
+- Jupyter Notebook 7.3.2
+
+## 3. Anomaly Analysis Notebook Testing
+
+Executed `04_data_quality_anomaly_utilisation_paths_fixed.ipynb` from beginning to end in the clean clone.
+
+Initially, the final cells failed because the required Excel report was missing.
+
+Investigated the Git history and identified that the `FinOpsFlow Reports` directory was deleted on 24 December 2026.
+
+Recovered the original `FinOpsFlow_Final_Anomaly_Report.xlsx` from Git history and restored a local copy inside the clean-test folder.
+
+The notebook was then executed again successfully without errors.
+
+### Verified Anomaly Results
+
+| Anomaly Type | Verified Count |
+|---|---:|
+| ZERO_COST | 13 |
+| HIGH_COST | 358 |
+| LONG_WINDOW | 367 |
+| UTIL_EXTREME | 28 |
+| Total Flags | 766 |
+| Unique Unusual Records | 699 |
+| One Flag Records | 632 |
+| Two Flag Records | 67 |
+| Three or More Flags | 0 |
+
+Additional verification:
+- Anomaly Summary: 9 rows × 2 columns.
+- Unusual Records: 699 rows × 27 columns.
+- Both required Excel sheets were successfully read.
+- All notebook cells executed without errors.
+
+## 4. Pending Work
+
+The following activities are not yet completed:
+
+1. Fresh execution testing of `05_business_unit_economics.ipynb`.
+2. Execution testing of `date_cleaning.ipynb`.
+3. Final clean-clone verification.
+
+## 5. Important Notes
+
+- The recovered Excel report was placed only in the separate clean-test folder.
+- The original FinOpsFlow project was not modified during this recovery.
+- No changes were pushed to GitHub as part of today's clean-clone testing.
+- Business Unit Economics notebook testing remains pending.
+
+## 6. Conclusion
+
+The fresh GitHub clone, project structure, dataset, output files, documentation and Python environment were verified successfully.
+
+The Anomaly Analysis Notebook passed its complete fresh execution test, and all expected anomaly counts matched.
+
+Clean-clone testing is **partially completed**. Remaining notebook execution tests and final verification will be performed in the next session.
